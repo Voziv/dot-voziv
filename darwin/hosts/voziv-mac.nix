@@ -9,6 +9,7 @@
   homebrew = {
     casks = [
       "1password"
+      "azure-cli"
       "crystalfetch"
       "discord"
       "firefox"
@@ -27,7 +28,6 @@
     ];
 
     brews = [
-      "azure-cli"
       "composer"
       "nvm"
       "php"
