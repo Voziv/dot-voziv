@@ -31,6 +31,7 @@
       "composer"
       "nvm"
       "php"
+      "pnpm"
       "sane-backends"
       "tesseract"
     ];
